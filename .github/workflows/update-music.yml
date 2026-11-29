@@ -1,0 +1,57 @@
+name: Update music card
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"   # every 2 hours, off the hour to avoid peak load
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-music
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch music card
+        env:
+          MUSIC_UID: ${{ secrets.MUSIC_UID }}
+        run: |
+          mkdir -p assets/cards
+          fetch() {
+            local name="$1" url="$2" out="assets/cards/$1.svg" tmp
+            tmp="$(mktemp)"
+            for attempt in 1 2 3; do
+              if curl -fsSL --max-time 60 "$url" -o "$tmp" \
+                && grep -q "<svg" "$tmp" \
+                && ! grep -qiE "something went wrong|rate limit|error" "$tmp"; then
+                mv "$tmp" "$out"
+                echo "Updated $name"
+                return 0
+              fi
+              echo "Attempt $attempt failed for $name"
+              sleep $((attempt * 20))
+            done
+            echo "::warning::Could not refresh $name, keeping previous copy"
+          }
+
+          fetch music-dark  "https://music-profile.rayriffy.com/theme/dark.svg?uid=${MUSIC_UID}"
+          fetch music-light "https://music-profile.rayriffy.com/theme/light.svg?uid=${MUSIC_UID}"
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/cards/music-*.svg
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m "chore: refresh music card"
+          git pull --rebase origin main
+          git push
