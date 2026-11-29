@@ -70,22 +70,22 @@ Go-tos: Bad Omens, Marilyn Manson, Panic! at the Disco, Halsey.
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=KieranPritchard&show_icons=true&theme=holi">
-    <img src="https://github-readme-stats.vercel.app/api?username=KieranPritchard&show_icons=true&theme=default" alt="GitHub Stats">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/stats-dark.svg">
+    <img src="./assets/cards/stats-light.svg" alt="GitHub Stats">
   </picture>
 </div>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=KieranPritchard&theme=holi">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KieranPritchard&theme=default" alt="Top Languages">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/langs-dark.svg">
+    <img src="./assets/cards/langs-light.svg" alt="Top Languages">
   </picture>
 </div>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=KieranPritchard&theme=holi-theme">
-    <img src="https://streak-stats.demolab.com?user=KieranPritchard&theme=default" alt="GitHub Streak Stats">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/streak-dark.svg">
+    <img src="./assets/cards/streak-light.svg" alt="GitHub Streak Stats">
   </picture>
 </div>
 
