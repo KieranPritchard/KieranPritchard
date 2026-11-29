@@ -65,29 +65,26 @@ Go-tos: Bad Omens, Marilyn Manson, Panic! at the Disco, Halsey.
 ## 📊 My Stats
 
 <p align="center">
-  <img src="./assets/voronoi-territory.svg" alt="{{Kieran Pritchard}} — languages by area" width="100%" />
+  <img src="./assets/voronoi-territory.svg" alt="Kieran Pritchard — languages by area" width="100%" />
 </p>
 
-<div align="center">
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/stats-dark.svg">
-    <img src="./assets/cards/stats-light.svg" alt="GitHub Stats">
+    <img src="./assets/cards/stats-light.svg" alt="GitHub Stats" width="49%">
   </picture>
-</div>
-
-<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/langs-dark.svg">
-    <img src="./assets/cards/langs-light.svg" alt="Top Languages">
+    <img src="./assets/cards/langs-light.svg" alt="Top Languages" width="49%">
   </picture>
-</div>
+</p>
 
-<div align="center">
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/streak-dark.svg">
-    <img src="./assets/cards/streak-light.svg" alt="GitHub Streak Stats">
+    <img src="./assets/cards/streak-light.svg" alt="GitHub Streak Stats" width="100%">
   </picture>
-</div>
+</p>
 
 ---
 
