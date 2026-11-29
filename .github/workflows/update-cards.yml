@@ -43,6 +43,10 @@ jobs:
             echo "::warning::Could not refresh $name, keeping previous copy"
           }
 
+          # Activity graph
+          fetch activity-dark  "https://github-readme-activity-graph.vercel.app/graph?username=${USER}&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&area_color=38bdf8&hide_border=true&custom_title=Contribution%20Activity"
+          fetch activity-light "https://github-readme-activity-graph.vercel.app/graph?username=${USER}&bg_color=ffffff&color=0284c7&line=0284c7&point=0f172a&area=true&area_color=0284c7&hide_border=true&custom_title=Contribution%20Activity"
+
           # Dark variants
           fetch stats-dark   "https://github-readme-stats.vercel.app/api?username=${USER}&show_icons=true&theme=holi&hide_border=true"
           fetch langs-dark   "https://github-readme-stats.vercel.app/api/top-langs/?username=${USER}&theme=holi&layout=compact&card_width=467&hide_border=true"
