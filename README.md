@@ -28,7 +28,12 @@ Most developers only ever see one side of security. I build software and study h
 
 ### 🎶 What I'm Listening To
 
-[![Apple Music GitHub profile](https://music-profile.rayriffy.com/theme/dark.svg?uid=000096.8a6b7e4415ca4504b21a33b0dc9610b4.1950)](https://music-profile.rayriffy.com)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/music-dark.svg">
+    <img src="./assets/cards/music-light.svg" alt="Apple Music GitHub profile" width="60%">
+  </picture>
+</p>
 
 Go-tos: Bad Omens, Marilyn Manson, Panic! at the Disco, Halsey.
 
