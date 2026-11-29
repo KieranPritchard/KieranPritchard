@@ -70,6 +70,13 @@ Go-tos: Bad Omens, Marilyn Manson, Panic! at the Disco, Halsey.
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/activity-dark.svg">
+    <img src="./assets/cards/activity-light.svg" alt="Contribution Activity" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/stats-dark.svg">
     <img src="./assets/cards/stats-light.svg" alt="GitHub Stats" width="49%">
   </picture>
