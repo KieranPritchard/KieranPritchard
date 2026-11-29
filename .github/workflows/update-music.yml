@@ -40,8 +40,8 @@ jobs:
             echo "::warning::Could not refresh $name, keeping previous copy"
           }
 
-          fetch music-dark  "https://music-profile.rayriffy.com/theme/dark.svg?uid=${MUSIC_UID}"
-          fetch music-light "https://music-profile.rayriffy.com/theme/light.svg?uid=${MUSIC_UID}"
+          fetch music-dark  "https://music-profile.rayriffy.com/theme/dark.svg?uid=000096.8a6b7e4415ca4504b21a33b0dc9610b4.1950"
+          fetch music-light "https://music-profile.rayriffy.com/theme/dark.svg?uid=000096.8a6b7e4415ca4504b21a33b0dc9610b4.1950"
 
       - name: Commit changes
         run: |
