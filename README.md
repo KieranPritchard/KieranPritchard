@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img alt="Github Banner" src="./assets/aurora-hero.svg" />
+  <img alt="Animated pixel-art cyberpunk city banner" src="./KIROKAZE.gif" />
 
 I'm a T Level Digital Software Development student at Bournemouth & Poole College. I build software, then try to break it. That habit shows up in what I make: security tooling in Go and Python, web apps in Next.js, and CTF write-ups to test the theory.
 
@@ -11,8 +11,6 @@ I'm a T Level Digital Software Development student at Bournemouth & Poole Colleg
 
 </div>
 
----
-
 ## 👋 About Me
 
 - 🎓 **Studying:** T Level in Digital Software Development at Bournemouth & Poole College
@@ -20,8 +18,6 @@ I'm a T Level Digital Software Development student at Bournemouth & Poole Colleg
 - 🔐 **Security:** 13 TryHackMe write-ups published so far
 - 🛠️ **Building:** PHP projects for college, then security tools at night
 - 🌱 **Learning:** PHP for my exams, and how to get ready for the world of work
-
----
 
 ## 🧰 Stack
 
@@ -45,8 +41,6 @@ I'm a T Level Digital Software Development student at Bournemouth & Poole Colleg
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-plain.svg" title="GitHub Actions" alt="GitHub Actions" height="50px" width="50px"/>
 </div>
 
----
-
 ## 📊 Stats
 
 <p align="center">
@@ -54,10 +48,7 @@ I'm a T Level Digital Software Development student at Bournemouth & Poole Colleg
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/activity-dark.svg">
-    <img src="./assets/cards/activity-light.svg" alt="Contribution Activity" width="100%">
-  </picture>
+  <img src="https://ghstats.dev/api/sparkline?username=KieranPritchard&amp;theme=ocean&amp;days=30&amp;width=320&amp;height=80" alt="GitHub contribution activity over the last 30 days" width="320" height="80">
 </p>
 
 <p align="center">
@@ -78,8 +69,6 @@ I'm a T Level Digital Software Development student at Bournemouth & Poole Colleg
   </picture>
 </p>
 
----
-
 ## 🏆 Highlights
 
 - 🏅 Distinction–Distinction* on my T Level Foundation in Digital coursework
@@ -87,8 +76,6 @@ I'm a T Level Digital Software Development student at Bournemouth & Poole Colleg
 - 🎖️ BPC Empathy Award
 - 🎙️ Student rep and governor at BPC
 - 🌐 Built and shipped my own portfolio from scratch with Next.js, Tailwind and shadcn/ui
-
----
 
 ## 🎮 Outside the Code
 
@@ -106,8 +93,6 @@ I'm a T Level Digital Software Development student at Bournemouth & Poole Colleg
 </p>
 
 Go-tos: Bad Omens, Marilyn Manson, Panic! at the Disco, Halsey.
-
----
 
 <!---
 KieranPritchard/KieranPritchard is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
